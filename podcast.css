@@ -1,0 +1,108 @@
+@import url('https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap');
+
+.top-container {
+    padding: 20px;
+    background-image: url("https://d2clawv67efefq.cloudfront.net/ccbp-static-website/podcasts-bg.png");
+    background-size: cover;
+    height: 40vh;
+}
+
+.podcast-heading {
+    color: white;
+    font-size: 50px;
+    font-weight: bold;
+    font-family: "Roboto";
+}
+
+.bottom-container {
+    padding: 30px;
+}
+
+.container {
+    margin: 10px;
+    text-align: center;
+    font-family: "Roboto";
+}
+
+.image {
+    width: 400px;
+}
+
+.heading {
+    color: #151765;
+    font-weight: bold;
+    font-size: 40px;
+    padding: 10px;
+}
+
+.para {
+    color: #5a7184;
+    font-size: 30px;
+}
+
+.puri-top-section {
+    background-color: #151765;
+    padding: 60px;
+    color: white;
+}
+
+.puri-image {
+    width: 300px;
+}
+
+.puri-top-desc {
+    padding-left: 20px;
+    font-family: "Roboto";
+}
+
+.puri-top-heading {
+    font-weight: bold;
+}
+
+.puri-top-para {
+    font-size: 30px;
+    font-weight: 500px;
+}
+
+.puri-bottom-section {
+    padding: 30px;
+}
+
+.puri-bottom-container {
+    margin-bottom: 50px;
+    margin-top: 30px;
+}
+
+.puri-bottom-description {
+    padding: 20px;
+    font-family: "Roboto";
+}
+
+.puri-bottom-heading {
+    font-size: 40px;
+    font-weight: bold;
+    color: #151765;
+}
+
+.puri-bottom-para {
+    color: #5a7184;
+    font-size: 30px;
+}
+
+.puri-bottom-time {
+    color: #151765;
+    font-size: 20px;
+}
+
+.button-container {
+    text-align: end;
+}
+
+.button {
+    background-color: #151765;
+    color: white;
+    width: 100px;
+    border-radius: 6px;
+    height: 50px;
+    font-size: 20px;
+}
